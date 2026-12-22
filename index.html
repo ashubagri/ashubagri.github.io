@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashu Bagri — Independent Developer and Researcher working across financial markets, science, hydrogen, Indian knowledge and VARTA.">
+  <title>Ashu Bagri | Independent Developer & Researcher</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121e30;
+      --text: #edf3fb;
+      --muted: #aab8ca;
+      --accent: #65d6c2;
+      --line: #26364c;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      padding: 20px 7%;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .brand { font-size: 21px; font-weight: bold; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-size: 14px; }
+    main { max-width: 1080px; margin: auto; padding: 55px 24px; }
+    .hero { padding: 45px 0 65px; }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.1; margin: 16px 0; }
+    h2 { font-size: 28px; margin-top: 0; }
+    .subtitle { font-size: 21px; color: var(--muted); }
+    .intro { max-width: 760px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+    .btn {
+      display: inline-block; padding: 12px 20px;
+      border: 1px solid var(--accent); border-radius: 7px;
+      font-weight: bold;
+    }
+    .btn.primary { background: var(--accent); color: #07131c; }
+    section { padding: 42px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      padding: 22px; border-radius: 12px;
+    }
+    .card h3 { margin-top: 0; }
+    .card p, section p { color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span {
+      border: 1px solid var(--line); border-radius: 20px;
+      padding: 7px 13px; color: var(--muted); font-size: 14px;
+    }
+    footer {
+      text-align: center; border-top: 1px solid var(--line);
+      padding: 28px 15px; color: var(--muted); font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav { gap: 12px; }
+      main { padding: 30px 20px; }
+      .hero { padding: 35px 0 45px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">Ashu Bagri</div>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="eyebrow">India | Global digital presence</div>
+    <h1>Independent Developer<br>&amp; Researcher</h1>
+    <div class="subtitle">Financial Markets · Science · Technology · Indian Knowledge</div>
+    <p class="intro">
+      I bring together more than 25 years of experience in equity and
+      derivatives markets with independent research, digital development
+      and an interest in connecting scientific thinking with traditional
+      Indian knowledge.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore My Projects</a>
+      <a class="btn" href="mailto:ashubagri@gmail.com">Contact Me</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I am an independent developer and researcher based in India.
+      My professional background includes extensive experience in
+      financial-market technical analysis, equity and derivatives research,
+      market reporting and analytical work.
+    </p>
+    <p>
+      I previously served as Assistant Vice President at SBI Cap Securities.
+      My academic background includes CA Intermediate and a Bachelor of
+      Commerce from the University of Mumbai.
+    </p>
+    <p>
+      Today, I explore the intersection of financial research, open-source
+      technology, science, hydrogen, sound and Indian knowledge systems.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects &amp; Research</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>VARTA Knowledge Network</h3>
+        <p>
+          An independent knowledge and conversation network covering
+          science, Indian knowledge, culture, nature and world affairs.
+        </p>
+        <a href="https://ashubagri.github.io/Varta/">Explore VARTA →</a>
+      </article>
+      <article class="card">
+        <h3>VARTA Individual Wealth Finder</h3>
+        <p>
+          A public-record discovery and official-verification initiative
+          focused on historical shareholder and issuer information.
+        </p>
+        <a href="https://github.com/ashubagri/Varta">View development →</a>
+      </article>
+      <article class="card">
+        <h3>India's Forgotten Shareholders</h3>
+        <p>
+          Research into historical shareholding records, unclaimed
+          dividends, company histories and shareholder recovery pathways.
+        </p>
+        <a href="https://github.com/ashubagri/Varta">Project repository →</a>
+      </article>
+      <article class="card">
+        <h3>Financial Markets Research</h3>
+        <p>
+          Independent research and technical analysis across equity
+          markets, derivatives, market trends and data-driven methods.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Science &amp; Hydrogen</h3>
+        <p>
+          Exploring hydrogen science, energy, scientific ideas and
+          connections between modern research and traditional knowledge.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Sound &amp; Indian Knowledge</h3>
+        <p>
+          Exploring Nada, music, ragas, culture and the relationship
+          between sound, human experience and scientific inquiry.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <h2>Areas of Interest &amp; Expertise</h2>
+    <div class="skills">
+      <span>Equity Markets</span>
+      <span>Derivatives Research</span>
+      <span>Technical Analysis</span>
+      <span>Financial Data</span>
+      <span>Open-Source Development</span>
+      <span>Hydrogen Science</span>
+      <span>Energy Research</span>
+      <span>Indian Knowledge Systems</span>
+      <span>Digital Publishing</span>
+      <span>AI Exploration</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>For research, collaboration and professional enquiries:</p>
+    <p><strong>Email:</strong> <a href="mailto:ashubagri@gmail.com">ashubagri@gmail.com</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/ashubagri">github.com/ashubagri</a></p>
+    <p><strong>Location:</strong> India</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Ashu Bagri · Independent Developer &amp; Researcher
+</footer>
+</body>
+</html>
